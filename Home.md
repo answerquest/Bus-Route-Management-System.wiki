@@ -35,10 +35,12 @@ Different strategies:
 
 ## Phase 1
 [[Display stops]]
+
 [[Create or Edit a Stop]]
 
 ## Phase 2
 [[Display Routes]]
+
 [[Create or Edit a Route]]
 
 ## Phase 3
@@ -48,5 +50,7 @@ Different strategies:
 
 # Other sites:
 http://narasimhadatta.info/bmtc_query.html
+
 https://transit.land/
+
 http://transitfeeds.com/
