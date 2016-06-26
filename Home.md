@@ -20,9 +20,9 @@ Different strategies:
 
 # Sections:
 
-## Display stops
+## [Display stops]
 
-## Create / Edit Stop:
+## [Create / Edit Stop]
 Enter unique stop code
 Set location on map
 Proximity check
