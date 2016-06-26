@@ -1,1 +1,0 @@
-![edit or add a route](http://i.imgur.com/ZGlBIPEl.jpg)
