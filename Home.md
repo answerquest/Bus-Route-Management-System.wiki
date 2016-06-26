@@ -5,8 +5,12 @@ Welcome to the Bus-Route-Management-System wiki!
 * Making bus routes management stop-centric
 * Putting stops and bus routes on the map
 
-# Roadmap:
+# Roadmap
 ![roadmap](http://i.imgur.com/xLwUH2Ol.jpg)
+
+# Quick Links
+* Original design doc here: <http://nikhilsheth.blogspot.in/2016/05/project-to-make-managing-bus-routes.html>
+* [GTFS specifications] (https://developers.google.com/transit/gtfs/)
 
 # Main functions
 
