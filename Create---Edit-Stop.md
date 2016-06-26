@@ -1,1 +1,0 @@
-![stop create or edit](http://i.imgur.com/77fWlNHl.jpg)
