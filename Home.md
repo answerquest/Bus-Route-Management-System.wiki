@@ -1,5 +1,6 @@
 Welcome to the Bus-Route-Management-System wiki!
 
+# Main funtions
 
 Unique code/ID function : scan through existing db, should be unique, auto-generate with prefix if user chooses (like STOP1 STOP2... R01, R02...)
 
@@ -20,9 +21,9 @@ Different strategies:
 
 # Sections:
 
-## [Display stops]
+## [[Display stops]]
 
-## [Create / Edit Stop]
+## [[Create / Edit Stop]]
 Enter unique stop code
 Set location on map
 Proximity check
@@ -33,9 +34,9 @@ Bulk upload stops data: detect & resolve duplicates
 
 Expiry date on a stop to decommission it : post that date, the stop may automatically disappear from routes it was listed on. -> Possibility of a replacement stop
 
-## Display Routes
+## [[Display Routes]]
 
-## Create/Edit Route:
+## [[Create/Edit Route]]
 Enter unique Route num/code
 
 Stops sequence : Relationship of stops
