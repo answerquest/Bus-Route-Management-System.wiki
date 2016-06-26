@@ -1,6 +1,6 @@
 Welcome to the Bus-Route-Management-System wiki!
 
-# Route Map:
+# Roadmap:
 ![roadmap](http://i.imgur.com/xLwUH2Ol.jpg)
 
 # Narrowing Down
