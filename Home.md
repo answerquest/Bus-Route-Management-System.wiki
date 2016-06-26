@@ -1,5 +1,8 @@
 Welcome to the Bus-Route-Management-System wiki!
 
+# Route Map:
+![roadmap](http://i.imgur.com/xLwUH2Ol.jpg)
+
 # Narrowing Down
 * Making any city's public transport system IoT-ready
 * Making bus routes management stop-centric
