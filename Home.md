@@ -1,6 +1,10 @@
 Welcome to the Bus-Route-Management-System wiki!
 
-# Main funtions
+# Narrowing Down
+* Making any city's public transport system IoT-ready
+* Making bus routes management stop-centric
+
+# Main functions
 
 Unique code/ID function : scan through existing db, should be unique, auto-generate with prefix if user chooses (like STOP1 STOP2... R01, R02...)
 
