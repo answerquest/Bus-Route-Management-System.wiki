@@ -33,14 +33,20 @@ Different strategies:
 
 # Sections:
 
-## [[Display stops]]
+## Phase 1
+[[Display stops]]
+[[Create or Edit a Stop]]
 
-## [[Create or Edit a Stop]]
+## Phase 2
+[[Display Routes]]
+[[Create or Edit a Route]]
 
-## [[Display Routes]]
+## Phase 3
+[[GTFS creation]]
 
-## [[Create or Edit a Route]]
-
+## Phase 4
 
 # Other sites:
 http://narasimhadatta.info/bmtc_query.html
+https://transit.land/
+http://transitfeeds.com/
