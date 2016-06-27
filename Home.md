@@ -34,16 +34,22 @@ Different strategies:
 # Sections:
 
 ## Phase 1
+[[Stops]]
+
 [[Display stops]]
 
 [[Create or Edit a Stop]]
 
 ## Phase 2
+[[Routes]]
+
 [[Display Routes]]
 
 [[Create or Edit a Route]]
 
 ## Phase 3
+[[Understanding GTFS]]
+
 [[GTFS creation]]
 
 ## Phase 4
