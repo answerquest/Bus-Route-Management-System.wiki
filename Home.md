@@ -8,7 +8,7 @@ Alternate contact : Yatish, devadigayatish [at] gmail.com
 ## Narrowing Down
 * A tool to help a public transit system like Pune's, digitize and easily manage their stops, routes and schedules data.
 * Making any city's public transport system IoT-ready
-* Putting stops and bus routes on the map
+* Putting bus stops and  bus routes on the map
 
 ### On technical side
 * Making bus routes management stop-centric
