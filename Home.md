@@ -1,13 +1,17 @@
 Welcome to the Bus-Route-Management-System wiki!
-# Current status of project:
+## Current status of project:
 27.6.16: Overall design is ready, specifics being put in place. Nothing coded as of now.
 
-# Narrowing Down
+## Narrowing Down
+* A tool to help a public transit system like Pune's, digitize and easily manage their stops, routes and schedules data.
 * Making any city's public transport system IoT-ready
-* Making bus routes management stop-centric
 * Putting stops and bus routes on the map
+### On technical side
+* Making bus routes management stop-centric
+* Make routes uniquely reference a central list of stops
+* Automate GTFS creation from a database of stops and routes
 
-# Roadmap
+## Roadmap
 ![roadmap](http://i.imgur.com/xLwUH2Ol.jpg)
 
 # Quick Links
