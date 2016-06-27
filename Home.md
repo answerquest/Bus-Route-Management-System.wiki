@@ -1,4 +1,6 @@
 Welcome to the Bus-Route-Management-System wiki!
+# Current status of project:
+27.6.16: Overall design is ready, specifics being put in place. Nothing coded as of now.
 
 # Narrowing Down
 * Making any city's public transport system IoT-ready
