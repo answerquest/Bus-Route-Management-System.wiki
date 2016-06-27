@@ -1,4 +1,6 @@
 Welcome to the Bus-Route-Management-System wiki!
+Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
+
 ## Current status of project:
 27.6.16: Overall design is ready, specifics being put in place. Nothing coded as of now.
 
@@ -6,10 +8,21 @@ Welcome to the Bus-Route-Management-System wiki!
 * A tool to help a public transit system like Pune's, digitize and easily manage their stops, routes and schedules data.
 * Making any city's public transport system IoT-ready
 * Putting stops and bus routes on the map
+
 ### On technical side
 * Making bus routes management stop-centric
 * Make routes uniquely reference a central list of stops
 * Automate GTFS creation from a database of stops and routes
+
+### Join us for the hackathon! Skills we're looking for:
+* PHP (or a better way to put it all on cross-platform web browser interface!)
+* MySQL (or a better way to store, retirieve and edit the data!)
+* Mapping on the web, using leaflet.js or Mapbox (or better!)
+* Javascript programming (or better!)
+* Web interface design: CSS, Bootstrap, HTML (or better!)
+
+> You don't have to have all these skills or perfection in any, if you just know the basics, that's enough. The most important skill is the ability to find code snippets online for what we want to do, and adapt them to our use case.
+
 
 ## Roadmap
 ![roadmap](http://i.imgur.com/xLwUH2Ol.jpg)
