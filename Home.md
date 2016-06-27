@@ -1,5 +1,6 @@
 Welcome to the Bus-Route-Management-System wiki!
 Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
+Alternate contact : Yatish, devadigayatish [at] gmail.com
 
 ## Current status of project:
 27.6.16: Overall design is ready, specifics being put in place. Nothing coded as of now.
