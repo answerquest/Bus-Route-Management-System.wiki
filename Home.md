@@ -10,6 +10,7 @@ Welcome to the Bus-Route-Management-System wiki!
 
 # Quick Links
 * Original design doc here: <http://nikhilsheth.blogspot.in/2016/05/project-to-make-managing-bus-routes.html>
+* [Some FAQs] (http://nikhilsheth.blogspot.in/2016/05/faqs-about-bus-routes-management-system.html)
 * [GTFS specifications] (https://developers.google.com/transit/gtfs/)
 
 # Main functions
