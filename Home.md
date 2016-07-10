@@ -1,11 +1,10 @@
 Welcome to the Bus-Route-Management-System wiki!
 
-Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com<br>
-Alternate contact : Yatish, devadigayatish [at] gmail.com
+Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 
 ## Current status of project:
 27.6.16: Overall design is ready, specifics being put in place. Nothing coded as of now.
-<br>5.7.16: Basic working prototype for demonstrating stops and routes linkage created here: <http://busroutes.freewebsitehosting.cu.cc/>
+<br>5.7.16: Basic working prototype for demonstrating stops and routes linkage created here: <http://busroutes.freewebsitehosting.cu.cc/>. Login with id: test, pw: test to explore it from the inside.
 
 ## Narrowing Down
 * A tool to help a public transit system like Pune's, digitize and easily manage their stops, routes and schedules data.
