@@ -1,5 +1,9 @@
 Welcome to the Bus-Route-Management-System wiki!
 
+## Concept Diagram
+![concept diagram](http://i.imgur.com/Q4hmBHj.jpg)
+
+
 Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 
 ## Current status of project:
