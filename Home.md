@@ -20,7 +20,7 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 * Make routes uniquely reference a central list of stops
 * Automate GTFS creation from a database of stops and routes
 
-### Join us for the hackathon! Skills we're looking for:
+### Join us for this project! Skills we're looking for:
 * PHP (or a better way to put it all on cross-platform web browser interface!)
 * MySQL (or a better way to store, retirieve and edit the data!)
 * Mapping on the web, using leaflet.js or Mapbox (or better!)
@@ -33,12 +33,14 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 ## Roadmap
 ![roadmap](http://i.imgur.com/xLwUH2Ol.jpg)
 
-# Quick Links
+## Quick Links
 * [Original design doc] (http://nikhilsheth.blogspot.in/2016/05/project-to-make-managing-bus-routes.html)
 * [Some FAQs] (http://nikhilsheth.blogspot.in/2016/05/faqs-about-bus-routes-management-system.html)
 * [GTFS specifications] (https://developers.google.com/transit/gtfs/)
 
-# Main functions
+# Sections:
+
+## System-wide functions
 
 Unique code/ID function : scan through existing db, should be unique, auto-generate with prefix if user chooses (like STOP1 STOP2... R01, R02...)
 
@@ -55,9 +57,6 @@ language tool : specific to PHP
 Different strategies:
 1. Just have 2 languages, default English & Marathi, so each text input has an -EN and -MR field.
 2. At system-wide level we define the languages we are using, keep a language switcher, and systems takes text/descr field input in that language. Keep a default for fallback in case text hasn't been entered for a lang. eg: gTranslate plugin in wordpress. At view side also, there would be a language switcher.
-
-
-# Sections:
 
 ## Phase 1
 [[Stops]]
