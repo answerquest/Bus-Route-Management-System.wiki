@@ -1,19 +1,26 @@
 ## Official docs n Data
-* [GTFS Specifications] (https://developers.google.com/transit/gtfs/)
+* [GTFS Reference] (https://developers.google.com/transit/gtfs/reference/)
 * Pune's old GTFS feed, the last one we've gotten from PMPML, dated around 2010: https://drive.google.com/open?id=0B8sY5vZfk1W5Z1dZa2dmTlY4aHc
 
 ## Earlier work / study done
 https://datameet.hackpad.com/Public-Transport-GTFS-Format-Analysis-soh7vdzRsW5 (will import relevant stuff from there)
 
-## Similar Projects
-https://github.com/google/transitfeed/wiki
+## Similar Projects and Related Links
+https://github.com/google/transitfeed/wiki <br>
+http://nationalrtap.org/supportcenter/Builder-Apps/GTFS-Builder <br>
+https://github.com/lamphanviet/gtfs-creator <br>
+http://conveyal.com/projects/open-data-tools/ <br>
+https://addtransit.com/gtfs-transit-file.php <br>
+http://transitapp.com/ <br>
 
 ## GTFS related resources on the web
 http://transitfeeds.com : Seems like a hub for transit providers. They have a great way of browsing through the data. You can open an operator's GTFS feed, see the routes, stops etc. Example : [Manila, Philippines](http://transitfeeds.com/p/philippines/71/latest). Even shows warnings where the submitted feed file deviates. One point noted : the transit system can introduce additional columns in the data And while browsing this one can really get to learn about the GTFS system.
 
 https://transit.land/playground/ : Visualizes routes and stops by map view in LA, USA
 
-## Study of another transit system's GTFS: 
+https://groups.google.com/forum/#!forum/transit-developers : Transit Developers : active google group of people from around the world working in this sector
+
+# Study of another transit system's GTFS: 
 from [Manila, Philippines](http://transitfeeds.com/p/philippines/71/latest)
 
 ### Stops
