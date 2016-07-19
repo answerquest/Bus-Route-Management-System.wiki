@@ -58,30 +58,34 @@ Different strategies:
 1. Just have 2 languages, default English & Marathi, so each text input has an -EN and -MR field.
 2. At system-wide level we define the languages we are using, keep a language switcher, and systems takes text/descr field input in that language. Keep a default for fallback in case text hasn't been entered for a lang. eg: gTranslate plugin in wordpress. At view side also, there would be a language switcher.
 
-## Phase 1
+### Phase 1 : Stops Management
 [[Stops]]
 
 [[Display stops]]
 
 [[Create or Edit a Stop]]
 
-## Phase 2
+### Phase 2 : Routes Management
 [[Routes]]
 
 [[Display Routes]]
 
 [[Create or Edit a Route]]
 
-## Phase 3
+### Phase 3 : GTFS Creation
 [[Understanding GTFS]]
 
 [[GTFS creation]]
 
-## Phase 4
+### Phase 4,5 : Bells and Whistles; wrapping in a container like Wordpress plugin
 
-# Other sites:
+## Other sites:
 http://narasimhadatta.info/bmtc_query.html
 
 https://transit.land/
 
 http://transitfeeds.com/
+
+## Paid Services:
+[AddTransit] (https://addtransit.com/gtfs-transit-file.php) <br>
+[Trillium] (http://trilliumtransit.com/gtfs/gtfs-manager/)
