@@ -86,4 +86,4 @@ The timings under the columns `arrival_time` and `departure_time` (kept identica
 
 Since majority of bus routes in Pune and other cities operate on a similar pattern, its probably a good idea to go with provisioning `frequencies.txt` in our GTFS.
 
-Note: For the time being, I'm not being able to find a trip under this route going in the reverse direction. In cities like Pune, the return trip can have a different set of stops than the onward trip because of one-way roads, diversions etc.
+Note: For the time being, I'm not being able to find a trip under this route going in the reverse direction. In cities like Pune, the return trip can have a different set of stops than the onward trip because of one-way roads, diversions etc. My guess at this time is that we have to provision another set of `trip_id`'s for the same route in `trips.txt` and `frequencies.txt`, and in `stop_times.txt` lay out that trip with the return sequence of stops.
