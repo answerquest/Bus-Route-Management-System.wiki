@@ -5,10 +5,12 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 ## Concept Diagram
 ![concept diagram](http://i.imgur.com/Q4hmBHj.jpg)
 
-## Current status of project:
+## Updates
 27.6.16: Overall design is ready, specifics being put in place. Nothing coded as of now.
 <br>5.7.16: Basic working prototype for demonstrating stops and routes linkage created here: <http://busroutes.freewebsitehosting.cu.cc/>. Login with id: test, pw: test to explore it from the inside.
-13.7.16: Achieved reverse relationship linking between routes and stops. So now when we see a stop's profile, we get a list of the routes that pass by it. [Example](http://busroutes.freewebsitehosting.cu.cc/stop/sadhu-vaswani-chowk/)
+<br>13.7.16: Achieved reverse relationship linking between routes and stops. So now when we see a stop's profile, we get a list of the routes that pass by it. [Example](http://busroutes.freewebsitehosting.cu.cc/stop/sadhu-vaswani-chowk/)
+<br>25.7.16: Built in timings/schedule fields for routes in the wordpress prototype. 
+<br>25.7.16: Am seriously considering the option of building this completely inside wordpress itself.
 
 ## Narrowing Down
 * A tool to help a public transit system like Pune's, digitize and easily manage their stops, routes and schedules data.
@@ -41,6 +43,7 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 # Sections:
 
 ## System-wide functions
+[[Unique code/ID function]] 
 
 Unique code/ID function : scan through existing db, should be unique, auto-generate with prefix if user chooses (like STOP1 STOP2... R01, R02...)
 
@@ -52,8 +55,9 @@ and suggested unique code if not.
 
 Note: In addition to user-assigned unique code, system could also assign a permanent unique id which will never change for that stop while user-decided unique code might change. This system unique code should be created by system itself when new stop/route is created, not by this unique code function. Eg: the way wordpress assigns a unique id number to anything created, whatever the post type etc be.
 
-Multilingual support : to discuss
-language tool : specific to PHP
+[[Multilingual]]
+
+Multilingual support : to discuss language tool : specific to PHP
 Different strategies:
 1. Just have 2 languages, default English & Marathi, so each text input has an -EN and -MR field.
 2. At system-wide level we define the languages we are using, keep a language switcher, and systems takes text/descr field input in that language. Keep a default for fallback in case text hasn't been entered for a lang. eg: gTranslate plugin in wordpress. At view side also, there would be a language switcher.
