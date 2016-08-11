@@ -2,22 +2,25 @@ Welcome to the Bus-Route-Management-System wiki!
 
 Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 
-## Concept Diagram
+### Concept Diagram
 ![concept diagram](http://i.imgur.com/Q4hmBHj.jpg)
 
-## Updates
+### Updates
 27.6.16: Overall design is ready, specifics being put in place. Nothing coded as of now.
 <br>5.7.16: Basic working prototype for demonstrating stops and routes linkage created here: <http://nikhilvj.cu.cc/busroutes/>. Login with id: test, pw: test to explore it from the inside.
 <br>13.7.16: Achieved reverse relationship linking between routes and stops. So now when we see a stop's profile, we get a list of the routes that pass by it. [Example](http://nikhilvj.cu.cc/busroutes/stop/sadhu-vaswani-chowk/)
 <br>25.7.16: Built in timings/schedule fields for routes in the wordpress prototype. 
 <br>25.7.16: Am seriously considering the option of building this completely inside wordpress itself.
+<br>11.8.16: Shifted the prototype to another server that should work much quicker.
+<br>11.8.16: Looking for testers, enthusiasts! Please get in touch, you'll be added as editors on the protoype site and you can try out the system and give feedback. No technical skills needed.
 
-## Narrowing Down
+<hr>
+## Aim(s) of the project
 * A tool to help a public transit system like Pune's, digitize and easily manage their stops, routes and schedules data.
 * Making any city's public transport system IoT-ready
 * Putting bus stops and  bus routes on the map
 
-### On technical side
+#### On technical side...
 * Making bus routes management stop-centric
 * Make routes uniquely reference a central list of stops
 * Automate GTFS creation from a database of stops and routes
@@ -29,9 +32,9 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 * Javascript programming (or better!)
 * Web interface design: CSS, Bootstrap, HTML (or better!)
 
-> You don't have to have all these skills or perfection in any, if you just know the basics, that's enough. The most important skill is the ability to find code snippets online for what we want to do, and adapt them to our use case.
+> If you're interested in this but aren't sure about how you can contribute, please get in touch. We need all kinds of heads here.
 
-
+<hr>
 ## Roadmap
 ![roadmap](http://i.imgur.com/xLwUH2Ol.jpg)
 
