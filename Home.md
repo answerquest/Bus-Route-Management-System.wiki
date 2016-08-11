@@ -7,8 +7,8 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 
 ## Updates
 27.6.16: Overall design is ready, specifics being put in place. Nothing coded as of now.
-<br>5.7.16: Basic working prototype for demonstrating stops and routes linkage created here: <http://busroutes.freewebsitehosting.cu.cc/>. Login with id: test, pw: test to explore it from the inside.
-<br>13.7.16: Achieved reverse relationship linking between routes and stops. So now when we see a stop's profile, we get a list of the routes that pass by it. [Example](http://busroutes.freewebsitehosting.cu.cc/stop/sadhu-vaswani-chowk/)
+<br>5.7.16: Basic working prototype for demonstrating stops and routes linkage created here: <http://nikhilvj.cu.cc/busroutes/>. Login with id: test, pw: test to explore it from the inside.
+<br>13.7.16: Achieved reverse relationship linking between routes and stops. So now when we see a stop's profile, we get a list of the routes that pass by it. [Example](http://nikhilvj.cu.cc/busroutes/stop/sadhu-vaswani-chowk/)
 <br>25.7.16: Built in timings/schedule fields for routes in the wordpress prototype. 
 <br>25.7.16: Am seriously considering the option of building this completely inside wordpress itself.
 
