@@ -13,7 +13,7 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 <br>25.7.16: Am seriously considering the option of building this completely inside wordpress itself.
 <br>11.8.16: Shifted the prototype to another server that should work much quicker.
 <br>11.8.16: Looking for testers, enthusiasts! Please get in touch, you'll be added as editors on the protoype site and you can try out the system and give feedback. No technical skills needed.
-
+<br>12.8.16: Snapshot of the prototype site uploaded on repo. How to redeploy at your end: Unzip the file. Set up a basic wordpress.org site on your server. Install the plugin "All-in-one WP migration". Find it in the dashboard sidebar, go to Import section, and upload this .wpress file. Follow the instructions given.
 <hr>
 ## Aim(s) of the project
 * A tool to help a public transit system like Pune's, digitize and easily manage their stops, routes and schedules data.
