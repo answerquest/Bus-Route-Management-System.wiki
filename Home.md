@@ -7,11 +7,10 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 
 ### Updates
 27.6.16: Overall design is ready, specifics being put in place. Nothing coded as of now.
-<br>5.7.16: Basic working prototype for demonstrating stops and routes linkage created here: <http://nikhilvj.cu.cc/busroutes/>. Login with id: test, pw: test to explore it from the inside.
-<br>13.7.16: Achieved reverse relationship linking between routes and stops. So now when we see a stop's profile, we get a list of the routes that pass by it. [Example](http://nikhilvj.cu.cc/busroutes/stop/sadhu-vaswani-chowk/)
+<br>5.7.16: Basic working prototype for demonstrating stops and routes linkage created here: <http://busroutes.freewebsitehosting.cu.cc/>. Login with id: test, pw: test to explore it from the inside.
+<br>13.7.16: Achieved reverse relationship linking between routes and stops. So now when we see a stop's profile, we get a list of the routes that pass by it. [Example](http://busroutes.freewebsitehosting.cu.cc/stop/sadhu-vaswani-chowk/)
 <br>25.7.16: Built in timings/schedule fields for routes in the wordpress prototype. 
-<br>25.7.16: Am seriously considering the option of building this completely inside wordpress itself.
-<br>11.8.16: Shifted the prototype to another server that should work much quicker.
+<br>25.7.16: Nikhil: Am seriously considering the option of building this completely inside wordpress itself. Challenges: bulk upload of stops/routes, interface for operators (use native wp post editing only or some other layout?)
 <br>11.8.16: Looking for testers, enthusiasts! Please get in touch, you'll be added as editors on the protoype site and you can try out the system and give feedback. No technical skills needed.
 <br>12.8.16: Snapshot of the prototype site uploaded on repo. How to redeploy at your end: Unzip the file. Set up a basic wordpress.org site on your server. Install the plugin "All-in-one WP migration". Find it in the dashboard sidebar, go to Import section, and upload this .wpress file. Follow the instructions given.
 <hr>
