@@ -33,7 +33,8 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 
 > If you're interested in this but aren't sure about how you can contribute, please get in touch. We need all kinds of heads here.
 
-<hr>
+----
+
 ## Roadmap
 
 ![roadmap](http://i.imgur.com/xLwUH2Ol.jpg)
