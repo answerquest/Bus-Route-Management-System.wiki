@@ -35,12 +35,13 @@ Project lead : Nikhil VJ, Contact : nikhil.js [at] gmail.com
 
 <hr>
 ## Roadmap
+
 ![roadmap](http://i.imgur.com/xLwUH2Ol.jpg)
 
 ## Quick Links
-* [Original design doc] (http://nikhilsheth.blogspot.in/2016/05/project-to-make-managing-bus-routes.html)
-* [Some FAQs] (http://nikhilsheth.blogspot.in/2016/05/faqs-about-bus-routes-management-system.html)
-* [GTFS specifications] (https://developers.google.com/transit/gtfs/)
+* Original design doc: <http://nikhilsheth.blogspot.in/2016/05/project-to-make-managing-bus-routes.html>
+* Some FAQs: <http://nikhilsheth.blogspot.in/2016/05/faqs-about-bus-routes-management-system.html>
+* GTFS specifications: <https://developers.google.com/transit/gtfs/>
 
 # Sections:
 
